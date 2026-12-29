@@ -1,2 +1,56 @@
 
 /* Your CSS Code here. */
+.* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f6f9;
+  color: #1e293b;
+  max-width: 720px;
+  margin: 30px auto;
+  padding: 0 16px;
+  line-height: 1.6;
+}
+
+/* Card styling for each outer container div */
+body > div {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left: 5px solid #3b82f6;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Subtle highlight for the tested elements without altering display type */
+[data-ns-test] {
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+/* Keep inputs and buttons clean and readable */
+button[data-ns-test] {
+  cursor: pointer;
+}
+
+input[data-ns-test] {
+  outline: none;
+  width: 110px;
+}
+
+h1[data-ns-test] {
+  font-size: 1.25rem;
+  margin: 6px 0;
+}
+
+p[data-ns-test],
+div[data-ns-test] {
+  margin: 6px 0;
+}
